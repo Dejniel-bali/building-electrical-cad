@@ -1,19 +1,19 @@
 # Residential Electrical Plan
 
-Tento repozitář obsahuje technickou dokumentaci a CAD modely pro návrh elektrických rozvodů v obytné budově. Projekt zahrnuje detailní půdorys s elektrickým schématem, specifikaci umístění svítidel, vypínačů, zásuvek a hlavních domácích spotřebičů. 
+This repository contains technical documentation and CAD models for a residential electrical wiring design. The project includes a detailed floor plan with a comprehensive electrical schematic overlay, specifying the placement of lighting fixtures, switches, power outlets, and major household appliances.
 
-Hodí se jako referenční materiál pro návrh domovních instalací a ukázka práce s CAD a elektrotechnickým softwarem.
+This project serves as a reference for residential installation design and a demonstration of proficiency in CAD and electrical engineering software.
 
-## Obsah repozitáře
+## Repository Contents
 
-* **`ukol3.pdf`**: Exportovaný půdorys a elektrické schéma ve formátu PDF pro rychlé prohlížení a tisk.
-* **`uloha3.sxe`**: Zdrojový soubor projektu vytvořený v programu ProfiCAD, obsahující topologii sítě a referenční značky komponent.
-* **`dum_ukol_c3.dwg`**: Standardní vektorový výkres ve formátu AutoCAD (DWG) obsahující konstrukční data.
+* [cite_start]**`ukol3.pdf`**: Exported floor plan and electrical schematic in PDF format for quick viewing and printing[cite: 1].
+* [cite_start]**`uloha3.sxe`**: Original ProfiCAD project file containing the electrical circuit topology and component symbols[cite: 42].
+* [cite_start]**`dum_ukol_c3.dwg`**: Standard AutoCAD vector drawing (DWG) containing the construction and technical data[cite: 63, 77].
 
-## Použité technologie a software
+## Recommended Software
 
-K plnému otevření a úpravám zdrojových souborů je doporučen následující software:
+To open and edit the source files, the following applications are recommended:
 
-* **ProfiCAD**: Pro otevření a editaci souboru `.sxe`.
-* **AutoCAD** (nebo alternativní DWG prohlížeč jako TrueView): Pro práci se souborem `.dwg`.
-* **Libovolný PDF prohlížeč**: Pro zobrazení schématu bez nutnosti instalace specializovaných programů.
+* **ProfiCAD**: For opening and editing the `.sxe` file.
+* **AutoCAD** (or any compatible DWG viewer like Autodesk TrueView): For working with the `.dwg` file.
+* **Any PDF Viewer**: For viewing the exported documentation.
