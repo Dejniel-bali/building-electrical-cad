@@ -1,0 +1,766 @@
+<document type="ProfiCAD sxe" version="12">
+<fonts letter="155,0,0,0,Lucida Sans Unicode,000000" text="110,0,0,0,Lucida Sans Unicode,000000" type="85,0,0,0,Arial,FF00FF" refs="85,0,0,0,Arial,008000" wire_names="85,0,0,0,Arial,000000" cross_refs="85,0,0,1,Arial,0000FF" outlets="85,0,0,0,Arial,000000" reports="85,0,0,0,Arial,000000"/>
+<PrintSettings PrinterName="" PaperSize="1" FormName="" SheetSizeX="0" SheetSizeY="0" WantsCustom="0" CustomSizeX="283" CustomSizeY="203"/>
+<PrintReportSettings paper_size_enum="9" sheet_size_x="210" sheet_size_y="297" color_bg_even="15727333" color_bg_header="8454143" color_grid="16777215"/>
+<PrinterSettings PaperSizeX="2970" PaperSizeY="2100" PhysicalOffestTenthMm_X="0" PhysicalOffestTenthMm_Y="0"/>
+<tb use="1" name="C:\Users\Public\Documents\ProfiCAD Library\_TB\standard9.ptb"/>
+<PageSettings bgColor="FFFFFF" zoom="100" frame="YES" showT="YES" showV="YES"/>
+<RefGridSettings FieldSize="50"/>
+<NumberingWire Prefill="1" Over="1" Digits="3" TypeRenumbering="0" ShowWireName="1" WireLabelDist_a="7" WireLabelDist_b="10" WireLabelDist_c="7" Vertically="1"/>
+<summary>
+<field name="author" value=""/>
+<field name="date" value="20.11.2025"/>
+</summary>
+<repo>
+<ppd name="C:\Users\mrhag\AppData\Local\Temp\dum_ukol_c3.ppd" fG="2377473c-e755-42b4-99de-f79717546665" lG="2377473c-e755-42b4-99de-f79717546665">
+<layers current="0">
+<layer name="0" v="1">
+<polyline op-lw="0" op-lc="3355443" pts="809.622,-157.1752,809.622,-35.5462,"/>
+<polyline op-lw="0" op-lc="3355443" pts="833.5963,-546.2374,833.5963,-37.3891,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,17.7729,809.622,124.1181,"/>
+<polyline op-lw="0" op-lc="3355443" pts="833.5963,17.7729,833.5963,137.6101,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,-157.1752,734.8218,-157.1752,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,-183.4409,734.8218,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="679.6591,-157.1752,548.6293,-157.1752,"/>
+<polyline op-lw="0" op-lc="3355443" pts="679.6591,-183.4409,622.0243,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="591.8881,-183.4409,591.8881,-530.3125,"/>
+<polyline op-lw="0" op-lc="3355443" pts="591.8881,-546.2374,809.622,-546.2374,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,-183.4409,809.622,-530.3125,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,-530.3125,622.0243,-530.3125,"/>
+<polyline op-lw="0" op-lc="3355443" pts="622.0243,-530.3125,622.0243,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="548.6293,-157.1752,502.4823,-157.1752,"/>
+<polyline op-lw="0" op-lc="3355443" pts="591.8881,-183.4409,502.4823,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="449.8167,-157.1752,309.5659,-157.1752,"/>
+<polyline op-lw="0" op-lc="3355443" pts="309.5659,-157.1752,309.5659,-546.2374,"/>
+<polyline op-lw="0" op-lc="3355443" pts="309.5659,-546.2374,591.8881,-546.2374,"/>
+<polyline op-lw="0" op-lc="3355443" pts="449.8167,-183.4409,331.9469,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="331.9469,-183.4409,331.9469,-530.3125,"/>
+<polyline op-lw="0" op-lc="3355443" pts="331.9469,-530.3125,591.8881,-530.3125,"/>
+<polyline op-lw="0" op-lc="3355443" pts="833.5963,137.6101,143.6933,137.6101,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,124.1181,131.8397,124.1181,"/>
+<polyline op-lw="0" op-lc="3355443" pts="169.1934,-183.4409,169.1934,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="169.1934,-900,833.5963,-900,"/>
+<polyline op-lw="0" op-lc="3355443" pts="833.5963,-900,833.5963,-546.2374,"/>
+<polyline op-lw="0" op-lc="3355443" pts="191.3234,-157.1752,191.3234,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="191.3234,-877.9751,809.622,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,-877.9751,809.622,-546.2374,"/>
+<polyline op-lw="0" op-lc="3355443" pts="191.3234,-157.1752,70.1545,-157.1752,"/>
+<polyline op-lw="0" op-lc="3355443" pts="169.1934,-183.4409,70.1545,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-20.2119,-183.4409,-238.2527,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-238.2527,-183.4409,-238.2527,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-238.2527,-877.9751,169.1934,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-20.2119,-157.1752,-238.2527,-157.1752,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,-157.1752,-265.7533,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="169.1934,-900,-833.5963,-900,"/>
+<polyline op-lw="0" op-lc="3355443" pts="131.8397,124.1181,131.8397,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="143.6933,137.6101,143.6933,900,"/>
+<polyline op-lw="0" op-lc="3355443" pts="143.6933,900,-833.5963,900,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-833.5963,900,-833.5963,-900,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-238.2527,-157.1752,-238.2527,-129.9686,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,-157.1752,-265.7533,-129.9686,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,-68.4784,-265.7533,14.053,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-238.2527,-68.4784,-238.2527,96.5844,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,152.2687,-265.7533,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,299.5581,-806.1148,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-238.2527,152.2687,-238.2527,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-238.2527,299.5581,-89.1188,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="131.8397,299.5581,-12.4849,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,41.3694,-265.7533,96.5844,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,41.3694,-806.1148,41.3694,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-806.1148,41.3694,-806.1148,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,14.053,-806.1148,14.053,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-806.1148,14.053,-806.1148,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-806.1148,-877.9751,-265.7533,-877.9751,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-806.1148,327.7545,-89.1188,327.7545,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-12.4849,327.7545,131.8397,327.7545,"/>
+<polyline op-lw="0" op-lc="3355443" pts="131.8397,327.7545,131.8397,882.046,"/>
+<polyline op-lw="0" op-lc="3355443" pts="131.8397,882.046,-806.1148,882.046,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-806.1148,882.046,-806.1148,327.7545,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-89.1188,327.7545,-89.1188,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-12.4849,327.7545,-12.4849,299.5581,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,152.2687,-238.2527,152.2687,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,96.5844,-238.2527,96.5844,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,-68.4784,-238.2527,-68.4784,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-265.7533,-131.3512,-238.2527,-131.3512,"/>
+<polyline op-lw="0" op-lc="3355443" pts="-20.2119,-157.1752,-20.2119,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="70.1545,-157.1752,70.1545,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="449.8167,-157.1752,449.8167,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="502.4823,-157.1752,502.4823,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="679.6591,-157.1752,679.6591,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="734.8218,-157.1752,734.8218,-183.4409,"/>
+<polyline op-lw="0" op-lc="3355443" pts="809.622,-35.5462,833.5963,-35.5462,"/>
+<polyline op-lw="0" op-lc="3355443" pts="833.5963,17.7729,809.622,17.7729,"/>
+<polyline op-lw="0" pts="-89.1188,321.406,-89.1188,391.9509,"/>
+<polyline op-lw="0" pts="-89.1188,391.9509,-82.4123,391.9509,"/>
+<polyline op-lw="0" pts="-82.4123,391.9509,-82.4123,313.9344,"/>
+<polyline op-lw="0" pts="-82.4123,313.9344,-89.1188,313.9344,"/>
+<arc_3p p_1x="-2894.964" p_1y="391.9509" p_2x="-2935.701" p_2y="366.1414" p_3x="-2964.892" p_3y="327.7545" op-lw="0"/>
+<polyline op-lw="0" pts="-252.003,152.2687,-204.2145,152.2687,"/>
+<polyline op-lw="0" pts="-204.2145,152.2687,-204.2145,143.8257,"/>
+<polyline op-lw="0" pts="-204.2145,143.8257,-253.6654,143.8257,"/>
+<polyline op-lw="0" pts="-253.6654,143.8257,-253.6654,152.2687,"/>
+<arc_3p p_1x="-2773.162" p_1y="143.8257" p_2x="-2765.648" p_2y="113.3567" p_3x="-2739.124" p_3y="96.5844" op-lw="0"/>
+<polyline op-lw="0" pts="-252.003,-68.4784,-192.8363,-68.4784,"/>
+<polyline op-lw="0" pts="-192.8363,-68.4784,-192.8363,-72.6474,"/>
+<polyline op-lw="0" pts="-192.8363,-72.6474,-252.003,-72.6474,"/>
+<polyline op-lw="0" pts="-252.003,-72.6474,-252.003,-68.4784,"/>
+<arc_3p p_1x="-2784.541" p_1y="-72.64735" p_2x="-2767.934" p_2y="-106.1423" p_3x="-2739.124" p_3y="-129.9686" op-lw="0"/>
+<polyline op-lw="0" pts="-20.2119,-170.308,-20.2119,-79.2823,"/>
+<polyline op-lw="0" pts="-20.2119,-79.2823,-13.6385,-79.2823,"/>
+<polyline op-lw="0" pts="-13.6385,-79.2823,-13.6385,-170.308,"/>
+<polyline op-lw="0" pts="-13.6385,-170.308,-20.2119,-170.308,"/>
+<arc_3p p_1x="-2963.738" p_1y="-79.28234" p_2x="-3018.45" p_2y="-104.4428" p_3x="-3047.531" p_3y="-157.1752" op-lw="0"/>
+<polyline op-lw="0" pts="449.8167,-170.308,449.8167,-122.5196,"/>
+<polyline op-lw="0" pts="449.8167,-122.5196,454.0029,-122.5196,"/>
+<polyline op-lw="0" pts="454.0029,-122.5196,454.0029,-170.308,"/>
+<polyline op-lw="0" pts="454.0029,-170.308,449.8167,-170.308,"/>
+<arc_3p p_1x="-3431.38" p_1y="-122.5196" p_2x="-3461.004" p_2y="-132.3147" p_3x="-3479.859" p_3y="-157.1752" op-lw="0"/>
+<polyline op-lw="0" pts="679.6591,-170.308,679.6591,-113.417,"/>
+<polyline op-lw="0" pts="679.6591,-113.417,684.0602,-113.417,"/>
+<polyline op-lw="0" pts="684.0602,-113.417,684.0602,-170.3486,"/>
+<polyline op-lw="0" pts="684.0602,-170.3486,679.6591,-170.308,"/>
+<arc_3p p_1x="-3661.437" p_1y="-113.417" p_2x="-3691.043" p_2y="-130.3939" p_3x="-3712.198" p_3y="-157.1752" op-lw="0"/>
+<polyline op-lw="0" pts="821.6092,17.7729,769.2694,17.7729,"/>
+<polyline op-lw="0" pts="769.2694,17.7729,769.2694,9.1969,"/>
+<polyline op-lw="0" pts="769.2694,9.1969,819.7765,9.1969,"/>
+<polyline op-lw="0" pts="819.7765,9.1969,821.6092,9.1969,"/>
+<polyline op-lw="0" pts="821.6092,9.1969,821.6092,17.7729,"/>
+<arc_3p p_1x="-3786.999" p_1y="-35.54621" p_2x="-3762.942" p_2y="-16.67469" p_3x="-3746.646" p_3y="9.196887" op-lw="0"/>
+<polyline op-lw="0" op-lc="255" pts="-784.5969,864.5681,-784.5969,582.7985,"/>
+<polyline op-lw="0" op-lc="255" pts="-784.5969,582.7985,-678.639,582.7985,"/>
+<polyline op-lw="0" op-lc="255" pts="-678.639,582.7985,-678.639,864.5681,"/>
+<polyline op-lw="0" op-lc="255" pts="-678.639,864.5681,-784.5969,864.5681,"/>
+<polyline op-lw="0" op-lc="255" pts="-771.6445,592.8031,-691.6275,592.8031,"/>
+<polyline op-lw="0" op-lc="255" pts="-691.6275,592.8031,-691.6275,618.5413,"/>
+<polyline op-lw="0" op-lc="255" pts="-691.6275,618.5413,-771.301,618.5413,"/>
+<polyline op-lw="0" op-lc="255" pts="-771.301,618.5413,-771.301,592.8031,"/>
+<polyline op-lw="0" op-lc="255" pts="-771.301,632.7231,-771.301,852.7908,-691.6275,852.7908,-691.6275,647.9402,-706.8447,632.7231,-771.301,632.7231,"/>
+<polyline op-lw="0" op-lc="255" pts="-787.6322,344.3532,-596.091,344.3532,-596.091,412.0126,-787.6322,412.0126,-787.6322,344.3532,"/>
+<circle centerx="-690.7923" centery="458.3655" tangentx="-655.2421" tangenty="458.3655" op-lw="0" op-lc="255"/>
+<polyline op-lw="0" op-lc="255" pts="-489.3777,344.0194,-489.3777,696.2555,-298.1354,696.2555,-298.1354,344.0194,-489.3777,344.0194,-298.1354,520.1375,-489.3777,696.2555,"/>
+<polyline op-lw="0" op-lc="255" pts="-276.8019,626.6098,-276.8019,344.8402,"/>
+<polyline op-lw="0" op-lc="255" pts="-276.8019,344.8402,-170.8441,344.8402,"/>
+<polyline op-lw="0" op-lc="255" pts="-170.8441,344.8402,-170.8441,626.6098,"/>
+<polyline op-lw="0" op-lc="255" pts="-170.8441,626.6098,-276.8019,626.6098,"/>
+<polyline op-lw="0" op-lc="255" pts="-263.8495,354.8449,-183.8326,354.8449,"/>
+<polyline op-lw="0" op-lc="255" pts="-183.8326,354.8449,-183.8326,380.5831,"/>
+<polyline op-lw="0" op-lc="255" pts="-183.8326,380.5831,-263.5061,380.5831,"/>
+<polyline op-lw="0" op-lc="255" pts="-263.5061,380.5831,-263.5061,354.8449,"/>
+<polyline op-lw="0" op-lc="255" pts="-263.5061,394.7649,-263.5061,614.8326,-183.8326,614.8326,-183.8326,409.9821,-199.0498,394.7649,-263.5061,394.7649,"/>
+<polyline op-lw="0" op-lc="255" pts="8.8031,336.6469,8.8031,500.5405,125.6951,500.5405,125.6951,336.6469,8.8031,336.6469,125.6951,418.5937,8.8031,500.5405,"/>
+<polyline op-lw="0" op-lc="255" pts="9.4227,710.9107,9.4227,876.4856,126.3147,876.4856,126.3147,710.9107,9.4227,710.9107,126.3147,793.6981,9.4227,876.4856,"/>
+<polyline op-lw="0" op-lc="255" pts="17.4804,551.2652,125.6951,551.2652,126.3147,680.3288,17.4804,680.3288,17.4804,551.2652,"/>
+<circle centerx="-31.37878" centery="611.799" tangentx="4.171467" tangenty="611.799" op-lw="0" op-lc="255"/>
+<polyline op-lw="0" op-lc="255" pts="-786.194,61.5647,-643.2085,61.5647,-643.2085,281.8436,-786.194,281.8436,-786.194,61.5647,-643.2085,171.7041,-786.194,281.8436,"/>
+<polyline op-lw="0" op-lc="255" pts="-775.9918,-155.0837,-775.9918,-574.9189,-500.8859,-574.9189,-500.8859,-464.3574,-639.934,-464.3574,-639.934,-155.0837,-775.9918,-155.0837,"/>
+<polyline op-lw="0" op-lc="255" pts="-764.915,-556.2441,-764.915,-153.6075,"/>
+<polyline op-lw="0" op-lc="255" pts="-764.915,-556.2441,-500.8859,-556.2441,"/>
+<polyline op-lw="0" op-lc="255" pts="-753.5775,-546.351,-706.631,-546.351,-706.631,-523.1915,-753.5775,-523.1915,-753.5775,-546.351,"/>
+<polyline op-lw="0" op-lc="255" pts="-693.5574,-546.351,-627.0005,-546.351,-627.0005,-519.0346,-693.5574,-519.0346,-693.5574,-546.351,"/>
+<polyline op-lw="0" op-lc="255" pts="-768.5948,0.172,-441.567,0.172,-441.567,-65.7603,-768.5948,-65.7603,-768.5948,0.172,"/>
+<polyline op-lw="0" op-lc="255" pts="-292.8154,-225.4655,-292.8154,-541.9751,-369.869,-541.9751,-369.869,-225.4655,-292.8154,-225.4655,-369.869,-383.7203,-292.8154,-541.9751,"/>
+<polyline op-lw="0" op-lc="255" pts="-194.8059,-851.5862,127.6101,-851.5862,127.6101,-526.3285,-194.8059,-526.3285,-194.8059,-851.5862,"/>
+<polyline op-lw="0" op-lc="255" pts="-180.3862,-837.2648,-50.336,-837.2648,-50.336,-784.3186,-178.4595,-784.3186,-178.4595,-837.2648,"/>
+<polyline op-lw="0" op-lc="255" pts="-30.106,-837.2648,107.6509,-837.2648,107.6509,-784.3186,-30.106,-784.3186,-30.106,-837.2648,"/>
+<polyline op-lw="0" op-lc="255" pts="-178.4595,-767.9534,-178.4595,-545.5797,-50.336,-545.5797,-50.336,-743.887,-74.4024,-767.9534,-178.4595,-767.9534,"/>
+<polyline op-lw="0" op-lc="255" pts="107.6509,-767.9534,107.6509,-545.5797,-30.106,-545.5797,-30.106,-743.887,-6.0396,-767.9534,107.6509,-767.9534,"/>
+<polyline op-lw="0" op-lc="255" pts="-226.8206,-448.3004,-226.8206,-204.9967,-126.9086,-204.9967,-126.9086,-448.3004,-226.8206,-448.3004,-126.9086,-326.6486,-226.8206,-204.9967,"/>
+<polyline op-lw="0" op-lc="255" pts="155.3672,-203.058,69.0354,-203.058,69.0354,-448.3004,155.3672,-448.3004,155.3672,-203.058,69.0354,-325.6792,155.3672,-448.3004,"/>
+<polyline op-lw="0" op-lc="255" pts="232.1619,-863.1022,603.6329,-863.1022,603.6329,-769.0755,225.301,-769.0755,225.301,-863.1022,232.1619,-863.1022,"/>
+<polyline op-lw="0" op-lc="255" pts="796.6483,-861.6311,724.8506,-861.6311,724.8506,-771.2101,796.6483,-771.2101,796.6483,-861.6311,724.8506,-816.4206,796.6483,-771.2101,"/>
+<circle centerx="395.7263" centery="-721.938" tangentx="433.6074" tangenty="-721.938" op-lw="0" op-lc="255"/>
+<circle centerx="526.7317" centery="-721.9647" tangentx="564.6128" tangenty="-721.9647" op-lw="0" op-lc="255"/>
+<circle centerx="655.7194" centery="-816.4202" tangentx="693.6005" tangenty="-816.4202" op-lw="0" op-lc="255"/>
+<polyline op-lw="0" op-lc="255" pts="372.0957,-509.9377,559.8517,-509.9377,559.8517,-458.3097,372.0957,-458.3097,372.0957,-509.9377,"/>
+<circle centerx="543.6721" centery="-483.713" tangentx="548.2311" tangenty="-483.713" op-lw="0" op-lc="255"/>
+<polyline op-lw="0" op-lc="255" pts="376.7352,-506.5175,554.8343,-506.5175,554.8343,-462.6437,376.7352,-462.6437,376.7352,-506.5175,"/>
+<polyline op-lw="0" op-lc="255" pts="578.1454,-342.513,578.1454,-251.1033,536.6026,-251.1033,536.6026,-340.5172,578.1454,-340.5172,"/>
+<polyline op-lw="0" op-lc="255" pts="572.5531,-330.538,572.5531,-263.0784,546.5889,-263.0784,546.5889,-328.9413,572.5531,-328.9413,"/>
+<circle centerx="563.7652" centery="-295.0119" tangentx="568.0006" tangenty="-295.0119" op-lw="0" op-lc="255"/>
+<polyline op-lw="0" op-lc="255" pts="675.0809,-503.3164,759.0329,-503.3164,759.0329,-381.5103,677.099,-381.5103,675.0809,-503.3164,"/>
+<polyline op-lw="0" op-lc="255" pts="745.7136,-498.8797,687.1893,-498.8797,687.1893,-466.6132,745.7136,-466.6132,745.7136,-498.8797,"/>
+<circle centerx="717.4605" centery="-424.2634" tangentx="754.8324" tangenty="-424.2634" op-lw="0" op-lc="255"/>
+<polyline op-lw="0" op-lc="255" pts="-301.4115,-830.9425,-301.4115,-716.5386,-374.9336,-716.5386,-374.9336,-830.9425,-301.4115,-830.9425,"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\půdorysy\.\kuchyňský dřez.ppd" fG="8ab5ee86-0cb7-4eef-bcbe-bf294354638d" lG="2435e8df-3c40-441a-9545-488830335a77">
+<layers current="0">
+<layer name="0" v="1">
+<rect left="-85" top="-50" right="85" bottom="50"/>
+<ellipse left="-15" top="-30" right="-5" bottom="-20" op-lw="1"/>
+<rect left="-75" top="-40" right="5" bottom="40" op-lw="1"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\kuchyň\.\chladnička s mrazící částí.ppd" n="EN 60617: 211-10-16" fG="488c2db7-4b67-4695-854e-adbaf3700c1d" lG="2b47253b-65a3-4c9a-b441-434d6cb4f5ed">
+<layers current="0">
+<layer name="0" v="1">
+<rect left="-40" top="-40" right="40" bottom="40"/>
+<outlet x="-40" y="0"/>
+<outlet x="0" y="40"/>
+<outlet x="40" y="0"/>
+<outlet x="0" y="-40"/>
+<text x="10" y="9" f="125,0,0,0,Arial,000000" l="1" tws="0">*</text>
+<text x="-10" y="9" f="125,0,0,0,Arial,000000" l="1" tws="0">*</text>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\kuchyň\.\elektrický sporák.ppd" fG="406b2453-9ed5-4c14-a9ab-83c8f97eb156" lG="310be9f3-8052-43bd-aee8-88151c33e29c">
+<layers current="0">
+<layer name="0" v="1">
+<rect left="-40" top="-40" right="40" bottom="40"/>
+<ellipse left="-30" top="10" right="-10" bottom="30"/>
+<ellipse left="10" top="-30" right="30" bottom="-10"/>
+<ellipse left="10" top="10" right="30" bottom="30"/>
+<outlet x="-40" y="0"/>
+<outlet x="0" y="40"/>
+<outlet x="40" y="0"/>
+<outlet x="0" y="-40"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\ostatní\.\rozvodné místo.ppd" n="EN 60617: 11-12-07" fG="0c92e05e-6ccc-49ab-be1b-bfae392549d6" lG="4190835e-1234-4721-8a78-eee79a7c90f6">
+<layers current="0">
+<layer name="0" v="1">
+<rect left="-60" top="-20" right="60" bottom="20"/>
+<outlet x="-50" y="20"/>
+<outlet x="-40" y="20"/>
+<outlet x="-30" y="20"/>
+<outlet x="-20" y="20"/>
+<outlet x="-10" y="20"/>
+<outlet x="0" y="20"/>
+<outlet x="10" y="20"/>
+<outlet x="20" y="20"/>
+<outlet x="30" y="20"/>
+<outlet x="40" y="20"/>
+<outlet x="50" y="20"/>
+<outlet x="50" y="-20"/>
+<outlet x="40" y="-20"/>
+<outlet x="30" y="-20"/>
+<outlet x="20" y="-20"/>
+<outlet x="10" y="-20"/>
+<outlet x="0" y="-20"/>
+<outlet x="-10" y="-20"/>
+<outlet x="-20" y="-20"/>
+<outlet x="-30" y="-20"/>
+<outlet x="-40" y="-20"/>
+<outlet x="-50" y="-20"/>
+<outlet x="-60" y="-10"/>
+<outlet x="-60" y="0"/>
+<outlet x="-60" y="10"/>
+<outlet x="60" y="10"/>
+<outlet x="60" y="0"/>
+<outlet x="60" y="-10"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\spínače\.\spínač střídavý.ppd" n="EN 60617: 11-14-06" fG="c9d9f97e-14b8-4c0c-ba1b-90d3f83ccf59" lG="71897a42-c594-43c6-baf7-25bd8ab89bab">
+<layers current="0">
+<layer name="0" v="1">
+<ellipse left="-15" top="-15" right="15" bottom="15"/>
+<polyline pts="6,-15,26,-50,"/>
+<polyline pts="-6,15,-26,50,"/>
+<polyline pts="26,-50,46,-38,"/>
+<polyline pts="-26,50,-46,38,"/>
+<outlet x="-15" y="0"/>
+<outlet x="0" y="15"/>
+<outlet x="15" y="0"/>
+<outlet x="0" y="-15"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\spínače\.\spínač křížový.ppd" n="EN 60617: 11-14-07" fG="f541ddd0-4133-4ca1-bef8-35cda524931d" lG="77d142e2-65e7-454e-a6b7-d2d4708d32da">
+<layers current="0">
+<layer name="0" v="1">
+<ellipse left="-15" top="-15" right="15" bottom="15"/>
+<polyline pts="6,-15,26,-50,"/>
+<polyline pts="-6,15,-26,50,"/>
+<polyline pts="26,-50,46,-38,"/>
+<polyline pts="-26,50,-46,38,"/>
+<outlet x="-15" y="0"/>
+<outlet x="0" y="15"/>
+<outlet x="15" y="0"/>
+<outlet x="0" y="-15"/>
+<polyline pts="-6,-15,-26,-50,"/>
+<polyline pts="6,15,26,50,"/>
+<polyline pts="-26,-50,-46,-38,"/>
+<polyline pts="26,50,46,38,"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\svítidla\.\svítidlo na stěnu.ppd" fG="a2633bcc-af3a-4847-aa46-cb18714e5121" lG="780ee3bf-9012-4925-a9c1-e2ad2c9aaff6">
+<layers current="0">
+<layer name="0" v="1">
+<polyline pts="-16,-16,16,16,"/>
+<polyline pts="-16,16,16,-16,"/>
+<outlet x="0" y="0"/>
+<polyline pts="-20,30,20,30,"/>
+<outlet x="-20" y="30"/>
+<outlet x="0" y="30"/>
+<outlet x="20" y="30"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\spínače\.\spínač.ppd" n="EN 60617: 11-14-01" fG="6ee63ab6-50d7-400c-bb3d-4f04247cc4cd" lG="8d77db45-6ee2-48f1-8acd-26d330a526d1">
+<layers current="0">
+<layer name="0" v="1">
+<ellipse left="-15" top="-15" right="15" bottom="15"/>
+<polyline pts="6,-15,26,-50,"/>
+<polyline pts="26,-50,46,-38,"/>
+<outlet x="-15" y="0"/>
+<outlet x="0" y="15"/>
+<outlet x="15" y="0"/>
+<outlet x="0" y="-15"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\zásuvky\zásuvka.ppd" n="EN 60617: 11-13-01" fG="0550162b-3c34-4958-acf4-a7c433c2357b" lG="9122f330-7f60-4788-a84c-f385ba43cb46">
+<layers current="0">
+<layer name="0" v="1">
+<polyline pts="0,-20,0,0,"/>
+<polybezier pts="-15,15,-15,-3,15,-3,15,15,"/>
+<outlet x="0" y="-20"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\kuchyň\.\elektrická trouba.ppd" fG="cbcf129d-fa5d-4c6c-b062-5f40b1992bdc" lG="96513135-668d-47f1-a868-b08d12e5653d">
+<layers current="0">
+<layer name="0" v="1">
+<rect left="-40" top="-40" right="40" bottom="40"/>
+<ellipse left="-10" top="0" right="11" bottom="20"/>
+<polyline pts="-40,-20,40,-20,"/>
+<outlet x="-40" y="0"/>
+<outlet x="0" y="40"/>
+<outlet x="40" y="0"/>
+<outlet x="0" y="-40"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\svítidla\.\svítidlo, světelný vývod.ppd" fG="a2633bcc-af3a-4847-aa46-cb18714e5121" lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50">
+<layers current="0">
+<layer name="0" v="1">
+<polyline pts="-16,-16,16,16,"/>
+<polyline pts="-16,16,16,-16,"/>
+<outlet x="0" y="0"/>
+</layer>
+</layers>
+</ppd>
+<ppd name="rozvody v budovách\ostatní\.\pračka.ppd" n="EN 60617: 211-10-09" fG="63a02407-6396-469d-a8d7-50b11a885588" lG="c4d5673e-4484-400f-8f49-4a9644fdfe9c">
+<layers current="0">
+<layer name="0" v="1">
+<rect left="-40" top="-40" right="40" bottom="40"/>
+<ellipse left="-11" top="-10" right="10" bottom="10"/>
+<outlet x="-40" y="0"/>
+<outlet x="0" y="40"/>
+<outlet x="40" y="0"/>
+<outlet x="0" y="-40"/>
+<ellipse left="-25" top="-25" right="25" bottom="25"/>
+</layer>
+</layers>
+</ppd>
+<DimStyle name="strojírenské" arrow="0" flel="0" off_ori="6" lbl_pos="1" align_text="0" f="110,0,0,0,Arial,800080" unit="0" num-digits="2" suppress-zeros="0">
+<DimLine op-lw="1" op-lc="8388608"/>
+<ExtLine op-lw="1" op-lc="32768"/>
+</DimStyle>
+</repo>
+<pages current="0">
+<page name="1" dim_style_name="strojírenské">
+<PageSizeSettings paper_size_enum="9" sheet_size_x="297" sheet_size_y="210" sheet_count_x="3" source="0"/>
+<PagePrintSettings paper_size_enum="9" sheet_size_x="297" sheet_size_y="210"/>
+<tb use="1"/>
+<summary>
+<field name="_du" value="mm"/>
+<field name="_pa" value="1"/>
+<field name="_pcs" value=""/>
+<field name="_pcsc" value=""/>
+<field name="_po" value="1"/>
+<field name="_potb" value="1"/>
+<field name="_sc" value=""/>
+<field name="nazev" value=""/>
+<field name="nazevDopln" value=""/>
+</summary>
+<layers current="1">
+<layer name="0" v="1">
+<elem lG="2377473c-e755-42b4-99de-f79717546665" x="1344" y="942" sX="0.9677" sY="0.9678"/>
+</layer>
+<layer name="zapojeni" v="1">
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="2100" y="1020">
+<attributes>
+<attribute name="_ref" value="1" v="0" al="6" x="2029" y="1000"/>
+<attribute name="_type" value="201" v="1" al="6" x="2089" y="1020"/>
+</attributes>
+</elem>
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="1620" y="460">
+<attributes>
+<attribute name="_ref" value="2" v="0" al="6" x="1549" y="440"/>
+<attribute name="_type" value="201" v="1" al="6" x="1589" y="440"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1900" y="900" a="-1800">
+<attributes>
+<attribute name="_ref" value="3" v="0" al="6" x="1859" y="880"/>
+<attribute name="_type" value="201" v="1" al="6" x="1919" y="920"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1600" y="900" a="-1800">
+<attributes>
+<attribute name="_ref" value="4" v="0" al="6" x="1559" y="880"/>
+<attribute name="_type" value="201" v="1" al="6" x="1619" y="920"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1320" y="900" a="-1800">
+<attributes>
+<attribute name="_ref" value="5" v="0" al="6" x="1279" y="880"/>
+<attribute name="_type" value="201" v="1" al="6" x="1299" y="900"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1320" y="1100" a="-1800">
+<attributes>
+<attribute name="_ref" value="6" v="0" al="6" x="1279" y="1080"/>
+<attribute name="_type" value="201" v="1" al="6" x="1299" y="1100"/>
+</attributes>
+</elem>
+<wire pts="1600,900,1900,900,"/>
+<wire pts="1520,900,1320,900," drop1="1"/>
+<wire pts="1320,900,1320,1100,"/>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="1060" y="1000" a="-1800">
+<attributes>
+<attribute name="_ref" value="7" v="0" al="6" x="989" y="980"/>
+<attribute name="_type" value="209" v="1" al="6" x="1109" y="1040"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="860" y="1100" a="-1800">
+<attributes>
+<attribute name="_ref" value="8" v="0" al="6" x="819" y="1080"/>
+<attribute name="_type" value="209" v="1" al="6" x="819" y="1100"/>
+</attributes>
+</elem>
+<wire pts="1045,1000,860,1000,860,1100,"/>
+<elem lG="c4d5673e-4484-400f-8f49-4a9644fdfe9c" x="1740" y="700" a="-1800">
+<attributes>
+<attribute name="_ref" value="9" v="0" al="6" x="1673" y="680"/>
+<attribute name="_type" value="" v="0" al="6" x="1673" y="720"/>
+</attributes>
+</elem>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="1860" y="740" a="900">
+<attributes>
+<attribute name="_ref" value="10" v="0" al="6" x="1789" y="720"/>
+<attribute name="_type" value="203" v="1" al="6" x="1909" y="780"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1800" y="600" a="900">
+<attributes>
+<attribute name="_ref" value="11" v="0" al="6" x="1759" y="580"/>
+<attribute name="_type" value="203" v="1" al="6" x="1779" y="600"/>
+</attributes>
+</elem>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="1680" y="700" a="900">
+<attributes>
+<attribute name="_ref" value="12" v="0" al="6" x="1640" y="680"/>
+<attribute name="_type" value="214" v="1" al="6" x="1700" y="660"/>
+</attributes>
+</elem>
+<wire pts="1875,740,1920,740,1920,600,1800,600,"/>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="2080" y="740" a="900">
+<attributes>
+<attribute name="_ref" value="13" v="0" al="6" x="2009" y="720"/>
+<attribute name="_type" value="204" v="1" al="6" x="2109" y="700"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="2040" y="620" a="900">
+<attributes>
+<attribute name="_ref" value="14" v="0" al="6" x="1999" y="600"/>
+<attribute name="_type" value="204" v="1" al="6" x="2019" y="620"/>
+</attributes>
+</elem>
+<wire pts="2095,740,2140,740,2140,620,2040,620,"/>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1580" y="600" a="900">
+<attributes>
+<attribute name="_ref" value="15" v="0" al="6" x="1539" y="580"/>
+<attribute name="_type" value="201" v="1" al="6" x="1599" y="560"/>
+</attributes>
+</elem>
+<wire pts="1580,600,1580,900," drop2="1"/>
+<elem lG="77d142e2-65e7-454e-a6b7-d2d4708d32da" x="1520" y="1040" a="-1800">
+<attributes>
+<attribute name="_ref" value="16" v="0" al="6" x="1449" y="1020"/>
+<attribute name="_type" value="201" v="1" al="6" x="1509" y="1040"/>
+</attributes>
+</elem>
+<wire pts="2100,1035,2100,1080,1520,1080,1520,1055,"/>
+<wire pts="1520,1025,1520,900,1600,900,"/>
+<wire pts="1580,600,1635,600,1635,460,"/>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="1680" y="400">
+<attributes>
+<attribute name="_ref" value="17" v="0" al="6" x="1609" y="380"/>
+<attribute name="_type" value="202" v="1" al="6" x="1649" y="380"/>
+</attributes>
+</elem>
+<elem lG="2435e8df-3c40-441a-9545-488830335a77" x="1880" y="360" v="1" sX="1.3793">
+<attributes>
+<attribute name="_ref" value="18" v="0" al="6" x="1768" y="340"/>
+<attribute name="_type" value="" v="0" al="6" x="1768" y="380"/>
+</attributes>
+</elem>
+<elem lG="2b47253b-65a3-4c9a-b441-434d6cb4f5ed" x="1600" y="260">
+<attributes>
+<attribute name="_ref" value="19" v="0" al="6" x="1533" y="240"/>
+<attribute name="_type" value="" v="0" al="6" x="1533" y="280"/>
+</attributes>
+</elem>
+<elem lG="310be9f3-8052-43bd-aee8-88151c33e29c" x="2080" y="360">
+<attributes>
+<attribute name="_ref" value="20" v="0" al="6" x="2013" y="340"/>
+<attribute name="_type" value="" v="0" al="6" x="2013" y="380"/>
+</attributes>
+</elem>
+<elem lG="96513135-668d-47f1-a868-b08d12e5653d" x="2080" y="260" a="-900">
+<attributes>
+<attribute name="_ref" value="21" v="0" al="6" x="2013" y="240"/>
+<attribute name="_type" value="" v="0" al="6" x="2013" y="280"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1780" y="260" a="-900">
+<attributes>
+<attribute name="_ref" value="22" v="0" al="6" x="1739" y="240"/>
+<attribute name="_type" value="202" v="1" al="6" x="1799" y="280"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1940" y="260" a="-900">
+<attributes>
+<attribute name="_ref" value="23" v="0" al="6" x="1899" y="240"/>
+<attribute name="_type" value="202" v="1" al="6" x="1959" y="280"/>
+</attributes>
+</elem>
+<wire pts="1680,385,1680,260,1780,260,"/>
+<wire pts="1780,260,1940,260,"/>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="1540" y="260" a="900">
+<attributes>
+<attribute name="_ref" value="24" v="0" al="6" x="1500" y="240"/>
+<attribute name="_type" value="214" v="1" al="6" x="1580" y="300"/>
+</attributes>
+</elem>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="2020" y="400" a="-1800">
+<attributes>
+<attribute name="_ref" value="25" v="0" al="6" x="1980" y="380"/>
+<attribute name="_type" value="215" v="1" al="6" x="2040" y="360"/>
+</attributes>
+</elem>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="2120" y="200" a="-900">
+<attributes>
+<attribute name="_ref" value="26" v="0" al="6" x="2080" y="180"/>
+<attribute name="_type" value="215" v="1" al="6" x="2100" y="200"/>
+</attributes>
+</elem>
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="1300" y="740" a="-900">
+<attributes>
+<attribute name="_ref" value="27" v="0" al="6" x="1229" y="720"/>
+<attribute name="_type" value="205" v="1" al="6" x="1269" y="760"/>
+</attributes>
+</elem>
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="1300" y="100" a="-900">
+<attributes>
+<attribute name="_ref" value="28" v="0" al="6" x="1229" y="80"/>
+<attribute name="_type" value="205" v="1" al="6" x="1269" y="100"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1320" y="480" a="-900">
+<attributes>
+<attribute name="_ref" value="29" v="0" al="6" x="1279" y="460"/>
+<attribute name="_type" value="205" v="1" al="6" x="1299" y="480"/>
+</attributes>
+</elem>
+<elem lG="780ee3bf-9012-4925-a9c1-e2ad2c9aaff6" x="1140" y="180" a="-900">
+<attributes>
+<attribute name="_ref" value="30" v="0" al="6" x="1093" y="160"/>
+<attribute name="_type" value="207" v="1" al="6" x="1213" y="180"/>
+</attributes>
+</elem>
+<elem lG="780ee3bf-9012-4925-a9c1-e2ad2c9aaff6" x="1480" y="180" a="900">
+<attributes>
+<attribute name="_ref" value="31" v="0" al="6" x="1433" y="160"/>
+<attribute name="_type" value="206" v="1" al="6" x="1453" y="180"/>
+</attributes>
+</elem>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="1120" y="220" a="-900">
+<attributes>
+<attribute name="_ref" value="32" v="0" al="6" x="1049" y="200"/>
+<attribute name="_type" value="207" v="1" al="6" x="1149" y="260"/>
+</attributes>
+</elem>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="1500" y="220" a="900">
+<attributes>
+<attribute name="_ref" value="33" v="0" al="6" x="1429" y="200"/>
+<attribute name="_type" value="206" v="1" al="6" x="1489" y="240"/>
+</attributes>
+</elem>
+<wire pts="1300,725,1300,602,1320,602,1320,480,"/>
+<wire pts="1320,480,1320,297,1300,297,1300,115,"/>
+<wire pts="1135,220,1135,200,1140,200,1140,180,"/>
+<wire pts="1500,205,1480,180,"/>
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="1060" y="900" a="900">
+<attributes>
+<attribute name="_ref" value="34" v="0" al="6" x="989" y="880"/>
+<attribute name="_type" value="208" v="1" al="6" x="1089" y="860"/>
+</attributes>
+</elem>
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="580" y="440" a="-1800">
+<attributes>
+<attribute name="_ref" value="35" v="0" al="6" x="509" y="420"/>
+<attribute name="_type" value="208" v="1" al="6" x="649" y="460"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="860" y="720" a="-1800">
+<attributes>
+<attribute name="_ref" value="36" v="0" al="6" x="819" y="700"/>
+<attribute name="_type" value="208" v="1" al="6" x="839" y="720"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="860" y="360" a="-1800">
+<attributes>
+<attribute name="_ref" value="37" v="0" al="6" x="819" y="340"/>
+<attribute name="_type" value="208" v="1" al="6" x="839" y="360"/>
+</attributes>
+</elem>
+<wire pts="1060,915,1060,960,565,960,565,440,"/>
+<wire pts="1045,900,860,900,860,720,"/>
+<wire pts="860,720,860,360,"/>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="1160" y="100">
+<attributes>
+<attribute name="_ref" value="38" v="0" al="6" x="1120" y="80"/>
+<attribute name="_type" value="214" v="1" al="6" x="1180" y="140"/>
+</attributes>
+</elem>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="1460" y="100">
+<attributes>
+<attribute name="_ref" value="39" v="0" al="6" x="1420" y="80"/>
+<attribute name="_type" value="214" v="1" al="6" x="1480" y="140"/>
+</attributes>
+</elem>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="640" y="940" a="-1800">
+<attributes>
+<attribute name="_ref" value="40" v="0" al="6" x="600" y="920"/>
+<attribute name="_type" value="213" v="1" al="6" x="660" y="900"/>
+</attributes>
+</elem>
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="1220" y="1260" a="-900">
+<attributes>
+<attribute name="_ref" value="41" v="0" al="6" x="1149" y="1240"/>
+<attribute name="_type" value="210" v="1" al="6" x="1249" y="1300"/>
+</attributes>
+</elem>
+<elem lG="71897a42-c594-43c6-baf7-25bd8ab89bab" x="560" y="1480" a="-900">
+<attributes>
+<attribute name="_ref" value="42" v="0" al="6" x="489" y="1460"/>
+<attribute name="_type" value="210" v="1" al="6" x="589" y="1520"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="1260" y="1560" a="-900">
+<attributes>
+<attribute name="_ref" value="43" v="0" al="6" x="1219" y="1540"/>
+<attribute name="_type" value="210" v="1" al="6" x="1239" y="1560"/>
+</attributes>
+</elem>
+<elem lG="9a4e02f6-ca30-461d-93ca-923a7a1d6e50" x="760" y="1500" a="-900">
+<attributes>
+<attribute name="_ref" value="44" v="0" al="6" x="719" y="1480"/>
+<attribute name="_type" value="210" v="1" al="6" x="779" y="1460"/>
+</attributes>
+</elem>
+<wire pts="1205,1260,560,1260,560,1465,"/>
+<wire pts="575,1480,667,1480,667,1500,760,1500,"/>
+<wire pts="760,1500,760,1640,1260,1640,1260,1560,"/>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="1460" y="1460" a="900">
+<attributes>
+<attribute name="_ref" value="46" v="0" al="6" x="1389" y="1440"/>
+<attribute name="_type" value="212" v="1" al="6" x="1429" y="1460"/>
+</attributes>
+</elem>
+<elem lG="780ee3bf-9012-4925-a9c1-e2ad2c9aaff6" x="1440" y="1520" a="900">
+<attributes>
+<attribute name="_ref" value="48" v="0" al="6" x="1393" y="1500"/>
+<attribute name="_type" value="212" v="1" al="6" x="1413" y="1520"/>
+</attributes>
+</elem>
+<elem lG="780ee3bf-9012-4925-a9c1-e2ad2c9aaff6" x="660" y="1280" a="-1800">
+<attributes>
+<attribute name="_ref" value="49" v="0" al="6" x="613" y="1260"/>
+<attribute name="_type" value="211" v="1" al="6" x="693" y="1320"/>
+</attributes>
+</elem>
+<elem lG="8d77db45-6ee2-48f1-8acd-26d330a526d1" x="820" y="1280" a="-900">
+<attributes>
+<attribute name="_ref" value="50" v="0" al="6" x="749" y="1260"/>
+<attribute name="_type" value="211" v="1" al="6" x="849" y="1320"/>
+</attributes>
+</elem>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="600" y="1260">
+<attributes>
+<attribute name="_ref" value="51" v="0" al="6" x="560" y="1240"/>
+<attribute name="_type" value="213" v="1" al="6" x="620" y="1300"/>
+</attributes>
+</elem>
+<elem lG="9122f330-7f60-4788-a84c-f385ba43cb46" x="1460" y="1580" a="-900">
+<attributes>
+<attribute name="_ref" value="52" v="0" al="6" x="1420" y="1560"/>
+<attribute name="_type" value="213" v="1" al="6" x="1440" y="1580"/>
+</attributes>
+</elem>
+<wire pts="660,1280,805,1280,"/>
+<wire pts="1440,1520,1460,1475,"/>
+<elem lG="4190835e-1234-4721-8a78-eee79a7c90f6" x="1460" y="1160" a="-900">
+<attributes>
+<attribute name="_ref" value="53" v="0" al="6" x="1373" y="1140"/>
+<attribute name="_type" value="" v="0" al="6" x="1373" y="1180"/>
+</attributes>
+</elem>
+<wire pts="1505,1040,1470,1040,1470,1100,"/>
+<wire pts="1860,755,1860,1110,1480,1110,"/>
+<wire pts="2080,755,2140,755,2140,1130,1480,1130,"/>
+<wire pts="1680,415,2180,415,2180,1150,1480,1150,"/>
+<wire pts="1300,755,1300,1150,1440,1150,"/>
+<wire pts="1120,235,1120,1170,1440,1170,"/>
+<wire pts="1075,900,1284,1110,1440,1110,"/>
+<wire pts="1060,1015,1060,1160,1440,1160,"/>
+<wire pts="1475,1460,1475,1340,1470,1340,1470,1220,"/>
+<wire pts="1235,1260,1342,1260,1342,1220,1450,1220,"/>
+<wire pts="820,1265,1135,1265,1135,1220,1450,1220,"/>
+<wire pts="600,1240,540,1240,540,1820,1480,1820,1480,1580,">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="1480,1580,1480,1210,">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="640,960,640,1000,540,1000,540,1240," drop2="1">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="1160,80,1460,80,">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="1460,80,1480,80,1480,1110,">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="1520,260,1480,260," drop2="1">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="2020,420,2140,420,2140,200,">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="2140,420,2200,420,2200,1180,1480,1180," drop1="1">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="1660,700,1480,629," drop2="1">
+<op-lt head="čárkovaná, __ __ __ __ __ __ __ __ __ __ __ __ __ _" body="A,.5,-.25"/>
+</wire>
+<wire pts="1700,700,1660,700,"/>
+<wire pts="1560,260,1520,260,"/>
+<wire pts="2120,260,2120,230,2140,230,2140,200,"/>
+<wire pts="2080,400,2050,400,2050,420,2020,420,"/>
+<wire pts="1995,180,1995,660,1960,660,1960,1120,"/>
+<wire pts="1960,1130,1960,1140,"/>
+</layer>
+</layers>
+</page>
+</pages>
+</document>
