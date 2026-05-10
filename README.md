@@ -6,9 +6,9 @@ This project serves as a reference for residential installation design and a dem
 
 ## Repository Contents
 
-* [cite_start]**`ukol3.pdf`**: Exported floor plan and electrical schematic in PDF format for quick viewing and printing[cite: 1].
-* [cite_start]**`uloha3.sxe`**: Original ProfiCAD project file containing the electrical circuit topology and component symbols[cite: 42].
-* [cite_start]**`dum_ukol_c3.dwg`**: Standard AutoCAD vector drawing (DWG) containing the construction and technical data[cite: 63, 77].
+* **`ukol3.pdf`**: Exported floor plan and electrical schematic in PDF format for quick viewing and printing.
+* **`uloha3.sxe`**: Original ProfiCAD project file containing the electrical circuit topology and component symbols.
+* **`dum_ukol_c3.dwg`**: Standard AutoCAD vector drawing (DWG) containing the construction and technical data.
 
 ## Recommended Software
 
